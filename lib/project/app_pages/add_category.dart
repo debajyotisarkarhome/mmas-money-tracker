@@ -22,6 +22,8 @@ class AddCategory extends StatelessWidget {
   final CategoryItem? parentItem;
   static final _formKey4 = GlobalKey<FormState>(debugLabel: '_formKey4'),
       _formKey5 = GlobalKey<FormState>(debugLabel: '_formKey5');
+  static final _formKey4 = GlobalKey<FormState>(debugLabel: '_formKey4'),
+      _formKey5 = GlobalKey<FormState>(debugLabel: '_formKey5');
   AddCategory(
       {this.contextExEdit,
       this.contextEx,
